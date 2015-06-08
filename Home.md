@@ -1,1 +1,1 @@
-[Thesis](https://bytebucket.org/abhijaju_/thesis/raw/master/main.pdf)
+[Thesis](https://bitbucket.org/abhijaju_/thesis/src/master/main.pdf)
